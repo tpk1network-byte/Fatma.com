@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fatma.com</title>
+    <link rel="icon" type="image/png" href="img/hejab_girl.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        const savedTheme = localStorage.getItem("theme");
+        if (savedTheme) document.documentElement.setAttribute("data-theme", savedTheme);
+
+        const savedLang = localStorage.getItem("lang") || "ar";
+        document.documentElement.lang = savedLang;
+        document.documentElement.dir = savedLang === "ar" ? "rtl" : "ltr";
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        header .logo { order: 1; margin: 0; }
+        header .header-tools {
+            order: 2;
+            position: static;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0;
+        }
+        header nav { order: 3; margin: 0; }
+        #themeIcon { width: 22px; height: 22px; object-fit: contain; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">fatma al zahraa</a>
+        <div class="header-tools">
+            <button class="theme-toggle lang-toggle" id="langToggle" aria-label="تغيير اللغة">EN</button>
+            <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+                <img id="themeIcon" src="img/moon.png" alt="">
+            </button>
+        </div>
+        <nav>
+            <a href="#about" data-i18n="nav_about">عني</a>
+            <a href="#services" data-i18n="nav_services">خدماتي</a>
+            <a href="#contact" data-i18n="nav_contact">تواصل معي</a>
+        </nav>
+    </header>
+
+    <section class="main">
+        <div class="d1">
+            <div class="text">
+                <h2 data-i18n="hero_hi">أهلًا، أنا فاطمة 👋</h2>
+                <h1 data-i18n="hero_title">معلمة حاسوب</h1>
+                <p data-i18n="hero_desc">أنا فاطمة، معلمة حاسوب معتمدة</p>
+                <div class="buttons">
+                    <a href="other/cv.png" class="btn btn-fill" target="_blank" data-i18n="btn_cv">شاهد CV</a>
+                    <a href="#contact" class="btn btn-line" data-i18n="btn_contact">تواصل معي</a>
+                </div>
+            </div>
+
+            <div class="photo">
+                <img src="img/hejab_girl.png" alt="صورة فاطمة">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 data-i18n="about_title">عني</h2>
+        <p data-i18n="about_roles">مصممة | معلمة حاسوب | متخصصة</p>
+        <p data-i18n="about_text">اهلا, انا فاطمة<br>معلمة حاسوب متخصصة في مجالي شخصية مبدعة وطموحة، شغوفة بالتعلم وتطوير الذات، ولديّ مهارات في التربية الخاصة، وأدوات الذكاء الاصطناعي، وبرامج أدوبي، والتواصل.</p>
+    </section>
+
+    <section class="services" id="services">
+        <h2 data-i18n="services_title">خدماتي</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="img/desiner.png" alt="Digital Design icon">
+                <h3 data-i18n="s1_title">التصميم الديجيتل</h3>
+                <p data-i18n="s1_desc">أنا مصممة رقمية أحوّل الأفكار إلى تصاميم عصرية متقنة، وأمزج الألوان والخطوط بإحساس إبداعي راقٍ.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/camera.png" alt="Photography icon">
+                <h3 data-i18n="s2_title">التصوير الفوتوجرافي</h3>
+                <p data-i18n="s2_desc">أنا مصورة فوتوغرافية أقتنص اللحظات العابرة بعدستي، وأحوّل المشاهد العادية إلى صور مليئة بالحياة والمشاعر.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/leader_girl.png" alt="Leadership icon">
+                <h3 data-i18n="s3_title">القيادة</h3>
+                <p data-i18n="s3_desc">أنا قائدة ممتازة أُلهم فريقي بالثقة والوضوح، أتخذ القرارات بحكمة، وأحوّل التحديات إلى فرص نجاح.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/printer.png" alt="Digital Drawing icon">
+                <h3 data-i18n="s4_title">الرسم الديجيتل</h3>
+                <p data-i18n="s4_desc">أنا فنانة رقمية أتقن الرسم الديجيتال، أحوّل أفكاري إلى لوحات نابضة بالألوان وأطوّر مهارتي بشغف.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 data-i18n="contact_title">تواصل <span>معي</span></h2>
+
+        <div class="info">
+            <a href="mailto:fatmaahmed@gmail.com">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                <span dir="ltr">fatmaahmed@gmail.com</span>
+            </a>
+            <a href="tel:+201092042539">
+                <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                <span dir="ltr">+20 109 204 2539</span>
+            </a>
+        </div>
+
+        <div class="social">
+            <a href="#" aria-label="Messenger" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M12 3C6.8 3 3 6.9 3 11.6c0 2.6 1.2 4.9 3.1 6.4V21l2.9-1.6c.9.2 1.9.4 3 .4 5.2 0 9-3.9 9-8.2S17.2 3 12 3z"/><polyline points="7,13.5 10.5,10 13,12.5 17,9.5"/></svg>
+            </a>
+
+            <a href="https://www.facebook.com/fatma.alzahra.ahmed.2025?locale=ar_AR" aria-label="Facebook" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M14 8h2V4.5h-2.5C10.8 4.5 9.5 6 9.5 8.5v2H7V14h2.5v6.5H13V14h2.5l.5-3.5H13V8.8c0-.5.2-.8 1-.8z"/></svg>
+            </a>
+
+            <a href="https://www.instagram.com/fatmaalzahra.ahmed/?hl=ar" aria-label="Instagram" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <span data-i18n="footer_rights">© 2026 جميع الحقوق محفوظة لـ <a href="#" target="_blank" rel="noopener">prokur.exe</a></span>
+        <span data-i18n="footer_made">صُنع الموقع بواسطة <a href="#" target="_blank" rel="noopener">prokur.exe</a></span>
+    </footer>
+
+    <script>
+        const themeBtn = document.getElementById("themeToggle");
+        const themeIcon = document.getElementById("themeIcon");
+        const root = document.documentElement;
+
+        function applyTheme(theme) {
+            root.setAttribute("data-theme", theme);
+            localStorage.setItem("theme", theme);
+            themeIcon.src = theme === "light" ? "img/sun.png" : "img/moon.png";
+        }
+
+        applyTheme(localStorage.getItem("theme") || "dark");
+
+        themeBtn.addEventListener("click", () => {
+            const current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+            applyTheme(current === "light" ? "dark" : "light");
+        });
+
+        const translations = {
+            ar: {
+                nav_about: "عني",
+                nav_services: "خدماتي",
+                nav_projects: "مشاريعي",
+                nav_contact: "تواصل معي",
+                hero_hi: "أهلًا، أنا فاطمة 👋",
+                hero_title: "معلمة حاسوب",
+                hero_desc: "أنا فاطمة، معلمة حاسوب معتمدة",
+                btn_cv: "شاهد CV",
+                btn_contact: "تواصل معي",
+                about_title: "عني",
+                about_roles: "مصممة | معلمة حاسوب | متخصصة",
+                about_text: "اهلا, انا فاطمة<br>معلمة حاسوب متخصصة في مجالي شخصية مبدعة وطموحة، شغوفة بالتعلم وتطوير الذات، ولديّ مهارات في التربية الخاصة، وأدوات الذكاء الاصطناعي، وبرامج أدوبي، والتواصل.",
+                services_title: "خدماتي",
+                s1_title: "التصميم الديجيتل",
+                s1_desc: "أنا مصممة رقمية أحوّل الأفكار إلى تصاميم عصرية متقنة، وأمزج الألوان والخطوط بإحساس إبداعي راقٍ.",
+                s2_title: "التصوير الفوتوجرافي",
+                s2_desc: "أنا مصورة فوتوغرافية أقتنص اللحظات العابرة بعدستي، وأحوّل المشاهد العادية إلى صور مليئة بالحياة والمشاعر.",
+                s3_title: "القيادة",
+                s3_desc: "أنا قائدة ممتازة أُلهم فريقي بالثقة والوضوح، أتخذ القرارات بحكمة، وأحوّل التحديات إلى فرص نجاح.",
+                s4_title: "الرسم الديجيتل",
+                s4_desc: "أنا فنانة رقمية أتقن الرسم الديجيتال، أحوّل أفكاري إلى لوحات نابضة بالألوان وأطوّر مهارتي بشغف.",
+                contact_title: "تواصل <span>معي</span>",
+                footer_rights: '© 2026 جميع الحقوق محفوظة لـ <a href="#" target="_blank" rel="noopener">prokur.exe</a>',
+                footer_made: 'صُنع الموقع بواسطة <a href="#" target="_blank" rel="noopener">prokur.exe</a>'
+            },
+            en: {
+                nav_about: "About",
+                nav_services: "Services",
+                nav_projects: "Projects",
+                nav_contact: "Contact",
+                hero_hi: "Hello, I'm Fatma 👋",
+                hero_title: "Computer Teacher",
+                hero_desc: "I'm Fatma, a certified computer teacher",
+                btn_cv: "View CV",
+                btn_contact: "Contact me",
+                about_title: "About",
+                about_roles: "Designer | Computer Teacher | Specialist",
+                about_text: "Hello, I'm Fatma<br>A specialized computer teacher, creative and ambitious, passionate about learning and self-development, with skills in special education, AI tools, Adobe software, and communication.",
+                services_title: "My Services",
+                s1_title: "Digital Design",
+                s1_desc: "I'm a digital designer who turns ideas into polished, modern designs, blending colors and fonts with an elegant creative touch.",
+                s2_title: "Photography",
+                s2_desc: "I'm a photographer who captures fleeting moments through my lens, turning ordinary scenes into images full of life and emotion.",
+                s3_title: "Leadership",
+                s3_desc: "I'm an excellent leader who inspires my team with confidence and clarity, makes wise decisions, and turns challenges into success.",
+                s4_title: "Digital Drawing",
+                s4_desc: "I'm a digital artist who masters digital drawing, turning my ideas into vibrant paintings while passionately developing my skills.",
+                contact_title: "Contact <span>Me</span>",
+                footer_rights: '© 2026 All rights reserved to <a href="#" target="_blank" rel="noopener">prokur.exe</a>',
+                footer_made: 'Website made by <a href="#" target="_blank" rel="noopener">prokur.exe</a>'
+            }
+        };
+
+        const langBtn = document.getElementById("langToggle");
+
+        function setLang(lang) {
+            root.lang = lang;
+            root.dir = lang === "ar" ? "rtl" : "ltr";
+
+            document.querySelectorAll("[data-i18n]").forEach(el => {
+                const text = translations[lang][el.dataset.i18n];
+                if (text !== undefined) el.innerHTML = text;
+            });
+
+            langBtn.textContent = lang === "ar" ? "EN" : "ع";
+            localStorage.setItem("lang", lang);
+        }
+
+        setLang(localStorage.getItem("lang") || "ar");
+
+        langBtn.addEventListener("click", () => {
+            setLang(root.lang === "ar" ? "en" : "ar");
+        });
+    </script>
+</body>
+</html>
